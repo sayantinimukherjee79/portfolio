@@ -72,16 +72,21 @@ If you want to run this project locally, follow these steps:
 
 1️⃣ Clone the repository
 git clone https://github.com/sayantinimukherjee79/portfolio.git
+
 2️⃣ Navigate to the project folder
 cd portfolio
+
 3️⃣ Install dependencies
 npm install
+
 4️⃣ Start the development server
 npm start
 
 The project will run on:
 
 http://localhost:5173
+
+
 🌍 Live Demo
 
 You can view the live website here:
